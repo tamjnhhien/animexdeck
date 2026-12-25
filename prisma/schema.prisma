@@ -1,0 +1,107 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum MediaKind {
+  ANIMATION
+  COMIC
+}
+
+enum MediaFormat {
+  ANIME
+  CARTOON
+  DONGHUA
+  MANGA
+  MANHWA
+  WEBTOON
+  COMIC
+}
+
+enum MediaStatus {
+  IN_PROGRESS
+  PLANNED
+  COMPLETED
+  ON_HOLD
+}
+
+enum ActivityType {
+  ADDED
+  PROGRESS
+  STATUS
+  RATED
+}
+
+model MediaItem {
+  id            String      @id @default(cuid())
+  title         String
+  originalTitle String?
+  /// Derived from format on every write.
+  kind          MediaKind
+  format        MediaFormat
+  status        MediaStatus @default(PLANNED)
+  /// Episodes watched or chapters read.
+  progress      Int         @default(0)
+  /// Null while a series is ongoing.
+  total         Int?
+  rating        Int?
+  creator       String?
+  year          Int?
+  /// What the work is about; drives the statistics and generated covers.
+  genres        String[]
+  /// The reader's own labels.
+  tags          String[]
+  /// Markdown.
+  note          String?
+  coverUrl      String?
+  createdAt     DateTime    @default(now())
+  updatedAt     DateTime    @updatedAt
+
+  collections CollectionItem[]
+  activity    ActivityLog[]
+
+  /// Imports match existing works on this pair.
+  @@unique([title, format])
+  @@index([status, updatedAt])
+}
+
+model Collection {
+  id          String   @id @default(cuid())
+  name        String   @unique
+  description String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  items CollectionItem[]
+}
+
+model CollectionItem {
+  collectionId String
+  itemId       String
+  addedAt      DateTime @default(now())
+
+  collection Collection @relation(fields: [collectionId], references: [id], onDelete: Cascade)
+  item       MediaItem  @relation(fields: [itemId], references: [id], onDelete: Cascade)
+
+  @@id([collectionId, itemId])
+  @@index([itemId])
+}
+
+model ActivityLog {
+  id        String       @id @default(cuid())
+  itemId    String
+  type      ActivityType
+  /// Progress reached, or the rating given.
+  value     Int?
+  status    MediaStatus?
+  createdAt DateTime     @default(now())
+
+  item MediaItem @relation(fields: [itemId], references: [id], onDelete: Cascade)
+
+  @@index([createdAt])
+  @@index([itemId])
+}

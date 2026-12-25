@@ -1,0 +1,600 @@
+{
+  "app": "animexdeck",
+  "version": 1,
+  "collections": [
+    {
+      "name": "Top Animation Art Style",
+      "description": "Những phim đáng dừng hình để học màu, nét và chuyển động."
+    },
+    {
+      "name": "Cyberpunk & máy móc",
+      "description": "Đô thị tương lai, robot và những câu hỏi về con người."
+    },
+    {
+      "name": "Bậc thầy nét mực",
+      "description": "Tham khảo hatching, phối cảnh và bố cục trang."
+    },
+    {
+      "name": "Truyện tranh Việt Nam",
+      "description": "Truyện của tác giả Việt."
+    }
+  ],
+  "items": [
+    {
+      "title": "Frieren: Beyond Journey's End",
+      "originalTitle": "葬送のフリーレン",
+      "format": "ANIME",
+      "status": "IN_PROGRESS",
+      "progress": 17,
+      "total": 28,
+      "rating": 10,
+      "creator": "Madhouse",
+      "year": 2023,
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Drama"
+      ],
+      "tags": [
+        "xem cùng bạn",
+        "nhạc hay"
+      ],
+      "note": "## Nhịp phim\n\nKhoảng lặng quan trọng không kém các trận đánh. Chú ý cách **ánh sáng đổi màu theo mùa** để cho thấy thời gian trôi.\n\n- Tập 10: phân cảnh Aura\n- Tông nền ngả xanh khi hồi tưởng",
+      "coverUrl": null,
+      "collections": [
+        "Top Animation Art Style"
+      ],
+      "daysSinceUpdate": 0
+    },
+    {
+      "title": "Cowboy Bebop",
+      "originalTitle": "カウボーイビバップ",
+      "format": "ANIME",
+      "status": "COMPLETED",
+      "progress": 26,
+      "total": 26,
+      "rating": 9,
+      "creator": "Sunrise",
+      "year": 1998,
+      "genres": [
+        "Sci-fi",
+        "Action",
+        "Noir"
+      ],
+      "tags": [
+        "xem lại",
+        "nhạc hay"
+      ],
+      "note": "Dựng hình theo nhịp nhạc jazz. *Ballad of Fallen Angels* là tập nên xem lại khi cần ý tưởng chuyển cảnh.",
+      "coverUrl": null,
+      "collections": [
+        "Cyberpunk & máy móc"
+      ],
+      "daysSinceUpdate": 9
+    },
+    {
+      "title": "Fullmetal Alchemist: Brotherhood",
+      "originalTitle": "鋼の錬金術師",
+      "format": "ANIME",
+      "status": "COMPLETED",
+      "progress": 64,
+      "total": 64,
+      "rating": 10,
+      "creator": "Bones",
+      "year": 2009,
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Drama"
+      ],
+      "tags": [],
+      "note": null,
+      "coverUrl": null,
+      "collections": [],
+      "daysSinceUpdate": 21
+    },
+    {
+      "title": "Mob Psycho 100",
+      "originalTitle": "モブサイコ100",
+      "format": "ANIME",
+      "status": "IN_PROGRESS",
+      "progress": 22,
+      "total": 37,
+      "rating": 9,
+      "creator": "Bones",
+      "year": 2016,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Supernatural"
+      ],
+      "tags": [
+        "tham khảo nét vẽ"
+      ],
+      "note": "Nét vẽ méo mó có chủ đích. Tham khảo cho **smear frame** và hiệu ứng sơn dầu trên kính.",
+      "coverUrl": null,
+      "collections": [
+        "Top Animation Art Style"
+      ],
+      "daysSinceUpdate": 1
+    },
+    {
+      "title": "Avatar: The Last Airbender",
+      "originalTitle": null,
+      "format": "CARTOON",
+      "status": "COMPLETED",
+      "progress": 61,
+      "total": 61,
+      "rating": 10,
+      "creator": "Nickelodeon",
+      "year": 2005,
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Action"
+      ],
+      "tags": [
+        "xem lại",
+        "xem cùng gia đình"
+      ],
+      "note": null,
+      "coverUrl": null,
+      "collections": [],
+      "daysSinceUpdate": 30
+    },
+    {
+      "title": "Arcane",
+      "originalTitle": null,
+      "format": "CARTOON",
+      "status": "IN_PROGRESS",
+      "progress": 12,
+      "total": 18,
+      "rating": 9,
+      "creator": "Fortiche",
+      "year": 2021,
+      "genres": [
+        "Sci-fi",
+        "Fantasy",
+        "Drama"
+      ],
+      "tags": [
+        "tham khảo nét vẽ",
+        "nhạc hay"
+      ],
+      "note": "Texture vẽ tay phủ lên mô hình 3D. So sánh bảng màu **Piltover** (vàng ấm) với **Zaun** (xanh độc).",
+      "coverUrl": null,
+      "collections": [
+        "Top Animation Art Style"
+      ],
+      "daysSinceUpdate": 2
+    },
+    {
+      "title": "Gravity Falls",
+      "originalTitle": null,
+      "format": "CARTOON",
+      "status": "ON_HOLD",
+      "progress": 14,
+      "total": 40,
+      "rating": 8,
+      "creator": "Disney Television Animation",
+      "year": 2012,
+      "genres": [
+        "Mystery",
+        "Comedy",
+        "Supernatural"
+      ],
+      "tags": [
+        "xem cùng gia đình"
+      ],
+      "note": null,
+      "coverUrl": null,
+      "collections": [],
+      "daysSinceUpdate": 16
+    },
+    {
+      "title": "Over the Garden Wall",
+      "originalTitle": null,
+      "format": "CARTOON",
+      "status": "COMPLETED",
+      "progress": 10,
+      "total": 10,
+      "rating": 9,
+      "creator": "Cartoon Network Studios",
+      "year": 2014,
+      "genres": [
+        "Fantasy",
+        "Mystery",
+        "Adventure"
+      ],
+      "tags": [
+        "xem lại",
+        "ngắn gọn"
+      ],
+      "note": "Màu nền như bưu thiếp cũ. Xem lại mỗi mùa thu.",
+      "coverUrl": null,
+      "collections": [
+        "Top Animation Art Style"
+      ],
+      "daysSinceUpdate": 12
+    },
+    {
+      "title": "Link Click (Season 1)",
+      "originalTitle": "时光代理人",
+      "format": "DONGHUA",
+      "status": "PLANNED",
+      "progress": 0,
+      "total": 11,
+      "rating": null,
+      "creator": "LAN Studio",
+      "year": 2021,
+      "genres": [
+        "Mystery",
+        "Supernatural",
+        "Drama"
+      ],
+      "tags": [],
+      "note": null,
+      "coverUrl": null,
+      "collections": [],
+      "daysSinceUpdate": 5
+    },
+    {
+      "title": "Fog Hill of Five Elements",
+      "originalTitle": "雾山五行",
+      "format": "DONGHUA",
+      "status": "PLANNED",
+      "progress": 0,
+      "total": 7,
+      "rating": null,
+      "creator": "Samsara Animation",
+      "year": 2020,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "tags": [
+        "tham khảo nét vẽ"
+      ],
+      "note": "Muốn xem vì phong cách **thủy mặc** trong các cảnh giao đấu.",
+      "coverUrl": null,
+      "collections": [
+        "Top Animation Art Style"
+      ],
+      "daysSinceUpdate": 6
+    },
+    {
+      "title": "Berserk",
+      "originalTitle": "ベルセルク",
+      "format": "MANGA",
+      "status": "IN_PROGRESS",
+      "progress": 142,
+      "total": null,
+      "rating": 10,
+      "creator": "Kentaro Miura",
+      "year": 1989,
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Horror"
+      ],
+      "tags": [
+        "tham khảo nét vẽ",
+        "bản in"
+      ],
+      "note": "Học cách đánh **hatching** để tạo khối. Trang đôi luôn đáng dừng lại lâu hơn.",
+      "coverUrl": null,
+      "collections": [
+        "Bậc thầy nét mực"
+      ],
+      "daysSinceUpdate": 0
+    },
+    {
+      "title": "Vinland Saga",
+      "originalTitle": "ヴィンランド・サガ",
+      "format": "MANGA",
+      "status": "IN_PROGRESS",
+      "progress": 98,
+      "total": 220,
+      "rating": 9,
+      "creator": "Makoto Yukimura",
+      "year": 2005,
+      "genres": [
+        "Historical",
+        "Adventure",
+        "Drama"
+      ],
+      "tags": [
+        "bản in"
+      ],
+      "note": null,
+      "coverUrl": null,
+      "collections": [
+        "Bậc thầy nét mực"
+      ],
+      "daysSinceUpdate": 3
+    },
+    {
+      "title": "Akira",
+      "originalTitle": "アキラ",
+      "format": "MANGA",
+      "status": "COMPLETED",
+      "progress": 120,
+      "total": 120,
+      "rating": 10,
+      "creator": "Katsuhiro Otomo",
+      "year": 1982,
+      "genres": [
+        "Sci-fi",
+        "Action"
+      ],
+      "tags": [
+        "bản in",
+        "tham khảo nét vẽ"
+      ],
+      "note": "Chuẩn mực vẽ đô thị. Phối cảnh Neo-Tokyo và **vệt sáng xe máy**.",
+      "coverUrl": null,
+      "collections": [
+        "Cyberpunk & máy móc",
+        "Bậc thầy nét mực"
+      ],
+      "daysSinceUpdate": 18
+    },
+    {
+      "title": "Pluto",
+      "originalTitle": null,
+      "format": "MANGA",
+      "status": "ON_HOLD",
+      "progress": 31,
+      "total": 65,
+      "rating": 8,
+      "creator": "Naoki Urasawa",
+      "year": 2003,
+      "genres": [
+        "Sci-fi",
+        "Mystery"
+      ],
+      "tags": [
+        "ngắn gọn"
+      ],
+      "note": null,
+      "coverUrl": null,
+      "collections": [
+        "Cyberpunk & máy móc"
+      ],
+      "daysSinceUpdate": 14
+    },
+    {
+      "title": "Solo Leveling",
+      "originalTitle": "나 혼자만 레벨업",
+      "format": "MANHWA",
+      "status": "COMPLETED",
+      "progress": 179,
+      "total": 179,
+      "rating": 8,
+      "creator": "Chugong, DUBU",
+      "year": 2018,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "tags": [
+        "đọc trên điện thoại"
+      ],
+      "note": null,
+      "coverUrl": null,
+      "collections": [],
+      "daysSinceUpdate": 25
+    },
+    {
+      "title": "Omniscient Reader's Viewpoint",
+      "originalTitle": "전지적 독자 시점",
+      "format": "MANHWA",
+      "status": "IN_PROGRESS",
+      "progress": 86,
+      "total": null,
+      "rating": 9,
+      "creator": "sing N song, Sleepy-C",
+      "year": 2020,
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Drama"
+      ],
+      "tags": [
+        "đọc trên điện thoại"
+      ],
+      "note": null,
+      "coverUrl": null,
+      "collections": [],
+      "daysSinceUpdate": 1
+    },
+    {
+      "title": "Tower of God",
+      "originalTitle": "신의 탑",
+      "format": "WEBTOON",
+      "status": "ON_HOLD",
+      "progress": 203,
+      "total": null,
+      "rating": 7,
+      "creator": "SIU",
+      "year": 2010,
+      "genres": [
+        "Fantasy",
+        "Adventure"
+      ],
+      "tags": [
+        "đọc trên điện thoại"
+      ],
+      "note": null,
+      "coverUrl": null,
+      "collections": [],
+      "daysSinceUpdate": 28
+    },
+    {
+      "title": "Lore Olympus",
+      "originalTitle": null,
+      "format": "WEBTOON",
+      "status": "PLANNED",
+      "progress": 0,
+      "total": 280,
+      "rating": null,
+      "creator": "Rachel Smythe",
+      "year": 2018,
+      "genres": [
+        "Romance",
+        "Fantasy"
+      ],
+      "tags": [
+        "đọc trên điện thoại"
+      ],
+      "note": null,
+      "coverUrl": null,
+      "collections": [],
+      "daysSinceUpdate": 8
+    },
+    {
+      "title": "Saga",
+      "originalTitle": null,
+      "format": "COMIC",
+      "status": "IN_PROGRESS",
+      "progress": 37,
+      "total": null,
+      "rating": 9,
+      "creator": "Brian K. Vaughan, Fiona Staples",
+      "year": 2012,
+      "genres": [
+        "Sci-fi",
+        "Romance",
+        "Adventure"
+      ],
+      "tags": [
+        "bản in"
+      ],
+      "note": null,
+      "coverUrl": null,
+      "collections": [],
+      "daysSinceUpdate": 4
+    },
+    {
+      "title": "Bone",
+      "originalTitle": null,
+      "format": "COMIC",
+      "status": "PLANNED",
+      "progress": 0,
+      "total": 55,
+      "rating": null,
+      "creator": "Jeff Smith",
+      "year": 1991,
+      "genres": [
+        "Fantasy",
+        "Comedy",
+        "Adventure"
+      ],
+      "tags": [
+        "xem cùng gia đình"
+      ],
+      "note": null,
+      "coverUrl": null,
+      "collections": [
+        "Bậc thầy nét mực"
+      ],
+      "daysSinceUpdate": 7
+    },
+    {
+      "title": "Long Thần Tướng",
+      "originalTitle": null,
+      "format": "COMIC",
+      "status": "IN_PROGRESS",
+      "progress": 12,
+      "total": null,
+      "rating": 9,
+      "creator": "Phong Dương Comics",
+      "year": 2014,
+      "genres": [
+        "Historical",
+        "Fantasy",
+        "Mystery"
+      ],
+      "tags": [
+        "truyện Việt",
+        "bản in"
+      ],
+      "note": "Trang phục và kiến trúc thời Trần được nghiên cứu kỹ.",
+      "coverUrl": null,
+      "collections": [
+        "Truyện tranh Việt Nam"
+      ],
+      "daysSinceUpdate": 3
+    },
+    {
+      "title": "Thần Đồng Đất Việt",
+      "originalTitle": null,
+      "format": "COMIC",
+      "status": "PLANNED",
+      "progress": 0,
+      "total": null,
+      "rating": null,
+      "creator": "Lê Linh",
+      "year": 2002,
+      "genres": [
+        "Historical",
+        "Comedy"
+      ],
+      "tags": [
+        "truyện Việt",
+        "xem cùng gia đình"
+      ],
+      "note": null,
+      "coverUrl": null,
+      "collections": [
+        "Truyện tranh Việt Nam"
+      ],
+      "daysSinceUpdate": 10
+    },
+    {
+      "title": "Watchmen",
+      "originalTitle": null,
+      "format": "COMIC",
+      "status": "COMPLETED",
+      "progress": 12,
+      "total": 12,
+      "rating": 9,
+      "creator": "Alan Moore, Dave Gibbons",
+      "year": 1986,
+      "genres": [
+        "Mystery",
+        "Sci-fi",
+        "Drama"
+      ],
+      "tags": [
+        "ngắn gọn",
+        "bản in"
+      ],
+      "note": "Lưới **chín khung** đều đặn giữ nhịp cho cả truyện.",
+      "coverUrl": null,
+      "collections": [],
+      "daysSinceUpdate": 19
+    },
+    {
+      "title": "Invincible",
+      "originalTitle": null,
+      "format": "COMIC",
+      "status": "IN_PROGRESS",
+      "progress": 64,
+      "total": 144,
+      "rating": 8,
+      "creator": "Robert Kirkman, Cory Walker",
+      "year": 2003,
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-fi"
+      ],
+      "tags": [],
+      "note": null,
+      "coverUrl": null,
+      "collections": [],
+      "daysSinceUpdate": 2
+    }
+  ]
+}
