@@ -1,0 +1,16 @@
+.git
+.github
+.next
+.vercel
+node_modules
+src/generated
+tests
+docs
+playwright-report
+test-results
+coverage
+.env*
+*.md
+*.tsbuildinfo
+Dockerfile
+compose.yml

@@ -1,0 +1,62 @@
+# docker compose up --build                  app + database, migrated
+# docker compose run --rm seed               adds the sample library (safe to repeat)
+# docker compose up -d db                    only the database, for `npm run dev`
+name: animexdeck
+
+x-database-url: &database-url
+  DATABASE_URL: postgresql://animexdeck:${POSTGRES_PASSWORD:-animexdeck}@db:5432/animexdeck
+
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: animexdeck
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-animexdeck}
+      POSTGRES_DB: animexdeck
+    ports:
+      - "127.0.0.1:${DB_PORT:-5438}:5432"
+    volumes:
+      - db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "animexdeck"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  migrate:
+    image: ${MIGRATE_IMAGE:-animexdeck-migrate:local}
+    build:
+      context: .
+      target: migrate
+    environment: *database-url
+    depends_on:
+      db:
+        condition: service_healthy
+
+  seed:
+    image: ${MIGRATE_IMAGE:-animexdeck-migrate:local}
+    profiles: [seed]
+    command: npm run db:seed
+    environment: *database-url
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  app:
+    image: ${APP_IMAGE:-animexdeck:local}
+    build:
+      context: .
+      target: runner
+    init: true
+    environment:
+      <<: *database-url
+      ANIMEXDECK_PASSWORD: ${ANIMEXDECK_PASSWORD:-}
+    ports:
+      - "127.0.0.1:${APP_PORT:-3000}:3000"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    restart: unless-stopped
+
+volumes:
+  db:
